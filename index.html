@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Bilietynas</title>
+
+<style>
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#fffaf5;
+    color:#444;
+}
+
+/* MENIU */
+
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    background:#ffd9c7;
+    padding:18px;
+    text-align:center;
+    z-index:1000;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+nav a{
+    color:#7a4d3a;
+    text-decoration:none;
+    margin:0 20px;
+    font-size:20px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#ff7b54;
+}
+
+/* HEADER */
+
+header{
+    height:100vh;
+
+    background:
+    linear-gradient(rgba(255,245,235,0.4), rgba(255,245,235,0.4)),
+    url('https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f');
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+    padding:20px;
+}
+
+header h1{
+    font-size:85px;
+    color:white;
+    margin-bottom:20px;
+    text-shadow:2px 2px 10px rgba(0,0,0,0.4);
+}
+
+header p{
+    font-size:26px;
+    color:white;
+    max-width:700px;
+    text-shadow:2px 2px 8px rgba(0,0,0,0.4);
+}
+
+/* BENDROS SEKCIJOS */
+
+section{
+    padding:90px 10%;
+}
+
+h2{
+    text-align:center;
+    font-size:42px;
+    margin-bottom:40px;
+    color:#ff8c66;
+}
+
+/* APIE */
+
+.about{
+    background:#fff5ee;
+    border-radius:20px;
+    margin:40px;
+    line-height:1.9;
+    font-size:19px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+/* KONCERTAI */
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    border-radius:18px;
+    overflow:hidden;
+    transition:0.3s;
+    box-shadow:0 5px 20px rgba(0,0,0,0.08);
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:100%;
+    height:280px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:20px;
+}
+
+.card-content h3{
+    color:#ff8c66;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:15px;
+    background:#ffb38a;
+    color:white;
+    padding:12px 22px;
+    border-radius:10px;
+    text-decoration:none;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#ff8c66;
+}
+
+/* GALERIJA */
+
+.gallery{
+    background:#fff3eb;
+    border-radius:20px;
+    margin:40px;
+}
+
+.gallery-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.gallery-grid img{
+    width:100%;
+    height:240px;
+    object-fit:cover;
+    border-radius:15px;
+    transition:0.3s;
+}
+
+.gallery-grid img:hover{
+    transform:scale(1.04);
+}
+
+/* BILIETAI */
+
+.tickets{
+    background:#fff8f2;
+    border-radius:20px;
+    margin:40px;
+}
+
+.ticket-box{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    margin-bottom:25px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.ticket-box:hover{
+    transform:translateY(-5px);
+}
+
+.ticket-box h3{
+    color:#ff8c66;
+}
+
+/* KONTAKTAI */
+
+.contacts{
+    background:#fff3eb;
+    border-radius:20px;
+    margin:40px;
+    text-align:center;
+    line-height:2;
+    font-size:20px;
+}
+
+.contacts a{
+    color:#ff8c66;
+    text-decoration:none;
+}
+
+.contacts a:hover{
+    color:#ff5f2e;
+}
+
+/* FOOTER */
+
+footer{
+    background:#ffd9c7;
+    text-align:center;
+    padding:30px;
+    color:#7a4d3a;
+    margin-top:40px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- MENIU -->
+
+<nav>
+    <a href="#apie">Apie</a>
+    <a href="#koncertai">Koncertai</a>
+    <a href="#galerija">Galerija</a>
+    <a href="#bilietai">Bilietai</a>
+    <a href="#kontaktai">Kontaktai</a>
+</nav>
+
+<!-- HEADER -->
+
+<header>
+
+    <h1>Bilietynas</h1>
+
+    <p>
+        Vasaros koncertai, festivaliai ir muzika po atviru dangumi.
+    </p>
+
+</header>
+
+<!-- APIE -->
+
+<section id="apie" class="about">
+
+    <h2>Apie</h2>
+
+    <p>
+        Vasara Lietuvoje neįsivaizduojama be muzikos, šiltų vakarų ir nepamirštamų koncertų po atviru dangumi.
+        Bilietynas padeda atrasti ryškiausius vasaros renginius, jaukiausią koncertų atmosferą ir vietas, kuriose muzika sukuria geriausius prisiminimus.
+        Čia gali rasti informaciją apie artėjančius koncertus, festivalio nuotaikas ir bilietus į laukiamiausius renginius.
+        Muzika sujungia žmones, leidžia pabėgti nuo kasdienybės ir mėgautis vasaros akimirkomis su draugais.
+        Kiekvienas koncertas tampa ypatingu vakaru, pilnu gerų emocijų, šviesų ir vasariškos nuotaikos.
+    </p>
+
+</section>
+
+<!-- KONCERTAI -->
+
+<section id="koncertai">
+
+    <h2>Ateinantys vasaros koncertai</h2>
+
+    <div class="cards">
+
+        <div class="card">
+
+            <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f">
+
+            <div class="card-content">
+
+                <h3>Monika Liu • Palanga</h3>
+
+                <p>2026 Liepos 5 d.</p>
+
+                <p>Palangos koncertų salė</p>
+
+                <a href="https://www.bilietai.lt" target="_blank" class="btn">
+                    Pirkti bilietą
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="card">
+
+            <img src="https://images.unsplash.com/photo-1507874457470-272b3c8d8ee2">
+
+            <div class="card-content">
+
+                <h3>Free Finga Summer Live</h3>
+
+                <p>2026 Liepos 20 d.</p>
+
+                <p>Vilnius</p>
+
+                <a href="https://www.bilietai.lt" target="_blank" class="btn">
+                    Pirkti bilietą
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="card">
+
+            <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81">
+
+            <div class="card-content">
+
+                <h3>ba. Vasaros koncertas</h3>
+
+                <p>2026 Rugpjūčio 12 d.</p>
+
+                <p>Klaipėda</p>
+
+                <a href="https://www.bilietai.lt" target="_blank" class="btn">
+                    Pirkti bilietą
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- GALERIJA -->
+
+<section id="galerija" class="gallery">
+
+    <h2>Galerija</h2>
+
+    <div class="gallery-grid">
+  <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063">
+        <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d">
+        <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a">
+        <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3">
+        <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7">
+        <img src="https://images.unsplash.com/photo-1521334884684-d80222895322">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee">
+        <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819">
+        <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30">
+        <img src="https://images.unsplash.com/photo-1501612780327-45045538702b">
+
+    </div>
+
+</section>
+
+<!-- BILIETAI -->
+
+<section id="bilietai" class="tickets">
+
+    <h2>Bilietai</h2>
+
+    <div class="ticket-box">
+
+        <h3>Monika Liu koncertas</h3>
+
+        <p>Kaina nuo 35€</p>
+
+        <a href="https://www.bilietai.lt" target="_blank" class="btn">
+            Pirkti dabar
+        </a>
+
+    </div>
+
+    <div class="ticket-box">
+
+        <h3>Free Finga koncertas</h3>
+
+        <p>Kaina nuo 28€</p>
+
+        <a href="https://www.bilietai.lt" target="_blank" class="btn">
+            Pirkti dabar
+        </a>
+
+    </div>
+
+    <div class="ticket-box">
+
+        <h3>ba. koncertas</h3>
+
+        <p>Kaina nuo 25€</p>
+
+        <a href="https://www.bilietai.lt" target="_blank" class="btn">
+            Pirkti dabar
+        </a>
+
+    </div>
+
+</section>
+
+<!-- KONTAKTAI -->
+
+<section id="kontaktai" class="contacts">
+
+    <h2>Kontaktai</h2>
+
+    <p><strong>El. paštas:</strong> info@bilietynas.lt</p>
+
+    <p><strong>Adresas:</strong> Vilniaus g. 15, Šiauliai</p>
+
+    <p>
+        <strong>Google Maps:</strong>
+        <a href="https://maps.google.com" target="_blank">
+            Atidaryti žemėlapį
+        </a>
+    </p>
+
+    <p>
+        <strong>Instagram:</strong>
+        <a href="https://instagram.com" target="_blank">
+            instagram.com/bilietynas
+        </a>
+    </p>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <p>© 2026 Bilietynas. Vasaros koncertai Lietuvoje.</p>
+
+</footer>
+
+</body>
+</html>
